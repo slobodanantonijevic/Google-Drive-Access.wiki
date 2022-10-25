@@ -107,7 +107,7 @@ Main and only repository of the app serving as a single source of truth
 ### Jetpack Compose
 Jetpack Compose is a modern toolkit for building native Android UI. Jetpack Compose simplifies and accelerates UI development on Android with less code, powerful tools, and intuitive Kotlin APIse.
 
-For details about Composable screens visit the separate document **[HERE](https://github.com/smallpdf-recruiting/mobile-android-slobodan-antonijevic/wiki/UI-&-UX)**
+For details about Composable screens visit the separate document **[HERE](https://github.com/slobodanantonijevic/Google-Drive-Access/wiki/UI-&-UX)**
 
 ## Composable components
 Components are created to give the architecture robustness and re-usability with ease.
