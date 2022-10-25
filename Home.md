@@ -2,7 +2,7 @@
 
 ### Content
 The documentation is split into two sections
-* [Technical background](https://github.com/smallpdf-recruiting/mobile-android-slobodan-antonijevic/wiki/Technical-background)
+* [Technical background](https://github.com/slobodanantonijevic/Google-Drive-Access/wiki/Technical-background)
 * [User Interface / User Experience](https://github.com/smallpdf-recruiting/mobile-android-slobodan-antonijevic/wiki/UI-&-UX)
 
 ### Brief description
